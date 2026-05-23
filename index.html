@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body >
+    
+ <div class="header">
+<nav class="bg-neutral-primary fixed w-full z-20 top-0 start-0 border-0 border- navbar">
+  <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4 logo">
+    <a href="https://flowbite.com/" class="flex items-center space-x-3 rtl:space-x-reverse">
+        <img src="./icons8-icecream-50.png" class="h-7" alt="Flowbite Logo">
+        <span class="self-center text-xl text-white font-semibold whitespace-nowrap">Malai</span>
+    </a>
+    <div class="flex md:order-2 space-x-3 md:space-x-0 rtl:space-x-reverse btn1">
+      <img src="./icons8-cart-50.png" alt="" class="cart">
+        <button type="button" class="text-pink-500 bg-white hover:bg-red-600 hover:text-white box-border border border-transparent focus:ring-4 focus:ring-brand-medium shadow-xs font-medium leading-5 rounded-base text-sm px-6 py-1 focus:outline-none order">Order Now</button>
+        <button data-collapse-toggle="navbar-sticky" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-body rounded-base md:hidden hover:bg-neutral-secondary-soft hover:text-heading focus:outline-none focus:ring-2 focus:ring-neutral-tertiary" aria-controls="navbar-sticky" aria-expanded="false">
+            <span class="sr-only">Open main menu</span>
+            <svg class="w-6 h-6" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-width="2" d="M5 7h14M5 12h14M5 17h14"/></svg>
+        </button>
+    </div>
+    <div class="items-center justify-between hidden w-full md:flex md:w-auto md:order-1" id="navbar-sticky">
+      <ul class="flex flex-col p-4 md:p-0 mt-4 font-medium border border-default rounded-base bg-neutral-secondary-soft md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 md:border-0 md:bg-neutral-primary">
+        <li>
+          <a href="#" class="block py-2 px-3 text-white bg-brand rounded-sm md:bg-transparent md:text-fg-brand md:p-0 navbar1" aria-current="page">Our Products</a>
+        </li>
+        <li>
+          <a href="#" class="block py-2 px-3 text-white rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:p-0 md:dark:hover:bg-transparent navbar1">Sort of Ice Cream</a>
+        </li>
+        <li>
+          <a href="#" class="block py-2 px-3 text-white rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0  md:p-0 md:dark:hover:bg-transparent navbar1">About Us</a>
+        </li>
+        <li>
+          <a href="#" class="block py-2 px-3 text-white rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent navbar1">Gallery</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+  
+</nav>
+<!-- hero section start -->
+<section class="text-gray-600 body-font ">
+  <div class="container mx-auto flex px-5 py-24 items-center justify-center flex-col ">
+    <img class="lg:w-2/6 md:w-3/6 w-5/6 mb-10 object-cover object-center rounded hero" alt="hero" src="./bgremove.png">
+     <div class="overlay-text">
+    ICE CREAM
+  </div>
+    
+     
+  </div>
+</section>
+<!-- hero end -->
+ </div>
+<!-- card start -->
+<section class="text-gray-600 body-font ">
+  
+    <div class="flex flex-wrap -m-9 section2 ">
+      <div class="xl:w-1/4 md:w-1/2 p-10">
+        <div class="bg-gray-100 p-6 rounded-lg card1">
+          <img class="h-70 rounded w-full object-cover object-center mb-6 pic1" src="./pic1-removebg-preview.png" alt="content">
+          <h3 class="tracking-widest text-red-600 text-xs font-medium title-font">MANGO SPLIT</h3>
+          
+        </div>
+      </div>
+      <div class="xl:w-1/4 md:w-1/2 p-10">
+        <div class="bg-gray-100 p-6 rounded-lg card2">
+          <img class="h-70 rounded w-full object-cover object-center mb-6 pic1" src="./pic2-removebg-preview.png" alt="content">
+          <h3 class="tracking-widest text-red-600 text-xs font-medium title-font">STRAWBERRY SPLIT</h3>
+         
+        </div>
+      </div>
+      <div class="xl:w-1/4 md:w-1/2 p-10">
+        <div class="bg-gray-100 p-6 rounded-lg card3">
+          <img class="h-70 rounded w-full object-cover object-center mb-6 pic1" src="./pic3-removebg-preview.png" alt="content">
+          <h3 class="tracking-widest text-red-600 text-xs font-medium title-font">CHOCOLATE SPLIT</h3>
+         
+        </div>
+      </div>
+      <div class="xl:w-1/4 md:w-1/2 p-10">
+        <div class="bg-gray-100 p-6 rounded-lg card4">
+          <img class="h-70 rounded w-full object-cover object-center mb-6 pic1" src="./pic4.png" alt="content">
+          <h3 class="tracking-widest text-red-600 text-xs font-medium title-font">OREO SPLIT</h3>
+         
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- cart end -->
+ <!-- badge start -->
+ <section class="text-gray-600 body-font bg-pink-300 ">
+  <div class="container px-5 py-24 mx-auto ">
+    <div class="flex flex-wrap -m-4 badge">
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden cup1">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block  cup" src="./cup2.png">
+        </a>
+        <div class="mt-4">
+          
+          <h2 class="text-red-900 title-font text-lg font-medium">Pistachio</h2>
+          <p class="mt-1 text-red-900">$16.00</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden cup1">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block cup" src="./cup3.png">
+        </a>
+        <div class="mt-4">
+          
+          <h2 class="text-red-900 title-font text-lg font-medium">Shooting Stars</h2>
+          <p class="mt-1 text-red-900">$21.15</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden cup1">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block cup" src="./cup1.png">
+        </a>
+        <div class="mt-4">
+          
+          <h2 class="text-red-900 title-font text-lg font-medium">Rusmalai</h2>
+          <p class="mt-1 text-red-900">$12.00</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden cup1">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block cup" src="./cup4.png">
+        </a>
+        <div class="mt-4">
+          
+          <h2 class="text-red-900 title-font text-lg font-medium">Pinkish</h2>
+          <p class="mt-1 text-red-900">$18.40</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden cup1">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block cup" src="./cup6.png">
+        </a>
+        <div class="mt-4">
+          
+          <h2 class="text-red-900 title-font text-lg font-medium">ceramal crunch</h2>
+          <p class="mt-1 text-red-900">$16.00</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden cup1">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block cup" src="./cup5.png">
+        </a>
+        <div class="mt-4">
+         
+          <h2 class="text-red-900 title-font text-lg font-medium">Strawberry</h2>
+          <p class="mt-1 text-red-900">$21.15</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden cup1">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block cup " src="./cup7.png">
+        </a>
+        <div class="mt-4">
+          
+          <h2 class="text-red-900 title-font text-lg font-medium">Fruite chat</h2>
+          <p class="mt-1 text-red-900">$12.00</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden cup1">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block cup " src="./cup8.png">
+        </a>
+        <div class="mt-4">
+         
+          <h2 class="text-red-900 title-font text-lg font-medium">Blueberry</h2>
+          <p class="mt-1 text-red-900">$18.40</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- badge end -->
+ <!-- ecommerce start -->
+  <section class="text-gray-600 body-font overflow-hidden ecommerce1">
+  <div class=" px-5 py-24 mx-auto  ">
+    <div class="lg:w-4/5 mx-auto flex flex-wrap  ">
+      <img alt="ecommerce" class="lg:w-1/2 w-full lg:h-auto h-64 object-cover   object-center rounded pic" src="./cookies.png">
+      
+      <div class="lg:w-1/2 w-full lg:pl-10 lg:py-6 mt-6 lg:mt-0">
+        <img src="./plus.png" alt="" class="icons">
+       
+        <h1 class="text-red-800 text-3xl title-font font-medium mb-1">Malai Special</h1>
+        <div class="flex mb-4">
+          
+        </div>
+        <p class="leading-relaxed">Fam locavore kickstarter distillery. Mixtape chillwave tumeric sriracha taximy chia microdosing tilde DIY. XOXO fam indxgo juiceramps cornhole raw denim forage brooklyn. Everyday carry  seitan poutine tumeric. Gastropub blue bottle austin listicle pour-over. </p>
+        <div class="flex mt-6 items-center pb-5  border-gray-100 mb-5">
+          
+            
+            
+          <div class="flex ml-6 items-center">
+           
+            <div class="relative">
+
+            </div>
+          </div>
+        </div>
+        <div class="flex">
+          <span class="title-font font-medium text-2xl text-red-900">$58.00</span>
+          <button class="flex ml-auto text-white bg-red-600 border-0 py-2 px-6 focus:outline-none hover:bg-white hover:text-red-600 hover:border-2 rounded">Button</button>
+          <button class="rounded-full w-10 h-10 bg-white p-0 border-0 inline-flex items-center justify-center text-red-600 ml-4">
+            <svg fill="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ecommerce end -->
+ <!-- team start -->
+  <section class="text-gray-600 body-font carts">
+  <div class=" px-5 py-24  bg-black team">
+    <div class="flex flex-col text-center w-full mb-20">
+      <h1 class="text-2xl font-medium title-font mb-4 text-white">Malai Premium</h1>
+      <p class="lg:w-2/3 mx-auto leading-relaxed text-white ">Whatever cardigan tote bag tumblr hexagon brooklyn asymmetrical gentrify, <br> subway tile poke farm-to-table. Franzen you probably haven't heard of them.</p>
+    </div>
+    <div class="flex flex-wrap -m-4">
+      <div class="p-4 lg:w-1/4 md:w-1/2">
+        <div class="h-full flex flex-col items-center text-center">
+          <img alt="team" class="flex-shrink-0 rounded-lg w-full h-56 object-cover object-center mb-4 scoop" src="./scoop1.png">
+          <div class="w-full">
+            <h2 class="title-font font-medium text-lg text-white">Blue Berry</h2>
+            
+            
+            <button class="btn">Order Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="p-4 lg:w-1/4 md:w-1/2">
+        <div class="h-full flex flex-col items-center text-center">
+          <img alt="team" class="flex-shrink-0 rounded-lg w-full h-56 object-cover object-center mb-4 scoop" src="./scoop2.png">
+          <div class="w-full">
+            <h2 class="title-font font-medium text-lg text-white">Strawberry</h2>
+            
+            
+             <button class="btn">Order Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="p-4 lg:w-1/4 md:w-1/2">
+        <div class="h-full flex flex-col items-center text-center">
+          <img alt="team" class="flex-shrink-0 rounded-lg w-full h-56 object-cover object-center mb-4 scoop" src="./scoop3.png">
+          <div class="w-full">
+            <h2 class="title-font font-medium text-lg text-white">Orange</h2>
+            
+           
+            <button class="btn">Order Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="p-4 lg:w-1/4 md:w-1/2">
+        <div class="h-full flex flex-col items-center text-center">
+          <img alt="team" class="flex-shrink-0 rounded-lg w-full h-56 object-cover object-center mb-4 scoop" src="./scoop4.png">
+          <div class="w-full">
+            <h2 class="title-font font-medium text-lg text-white">Chocolate</h2>
+            
+            
+             <button class="btn">Order Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- team end -->
+ <!-- ecommerce 2 -->
+  <div class="ecommerce  ">
+  <section class="text-green-600 body-font overflow-hidden ">
+  <div class="container px-5 py-15 mx-auto ">
+    <div class="lg:w-4/5 mx-auto flex flex-wrap ">
+      <div class="lg:w-1/2 w-full lg:pr-10 lg:py-6 mb-6 lg:mb-0 heading">
+        
+        <h1 class="text-green-700 text-5xl title-font font-medium mb-4 ">Malai Special</h1>
+       
+        <p class="leading-relaxed mb-4">Fam locavore kickstarter distillery. Mixtape chillwave tumeric sriracha taximy chia microdosing tilde DIY. . Gastropub blue bottle austin listicle pour-over, neutra jean.</p>
+        
+       
+        <div class="flex">
+          <span class="title-font font-medium text-2xl text-green-600">$58.00</span>
+          <button class="flex ml-auto text-white bg-green-500  py-2 px-6 focus:outline-none hover:bg-white hover:text-green-500 border-2 rounded">Button</button>
+          <button class="rounded-full w-10 h-10 bg-white p-0 border-0 inline-flex items-center justify-center text-green-400 ml-4">
+            <svg fill="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-5 h-5" viewBox="0 0 24 24">
+              <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+      <img alt="ecommerce" class="lg:w-1/2 w-full lg:h-auto h-64 object-cover object-center rounded pista" src="./pista 2.png">
+    </div>
+  </div>
+</section>
+</div>
+<!-- ecommerce 2 end -->
+ <!-- footer start -->
+  <div class="footer1 ">
+  <footer class="text-white body-font">
+    
+  <div class=" px-5 py-100 mx-auto flex items-center sm:flex-row flex-col ">
+    
+    
+    <div class=" heading2">
+    <h1 style="color: black; font-size: 40px; font-weight: 700;">Malai</h1>
+    <p style="color: black; font-weight: 700;">Lorem, ipsum dolor sit amet consectetur adipisicing elit. <br> Quis hic, neque ad possimus ratione optio?</p>
+    </div>
+    <img src="./user.png" alt="" class="share"> 
+    <p class="share2">Share and follow</p>
+    <img src="./location.png" alt="" class="location">
+    <p class="location1">Lorem ipsum dolor sit amet consectetur <br> adipisicing elit. </p>
+    <span class="inline-flex sm:ml-auto sm:mt-0 mt-4 justify-center sm:justify-start logo2">
+      
+
+      <a class="text-black">
+        <svg fill="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-5 h-5" viewBox="0 0 24 24">
+          <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"></path>
+        </svg>
+      </a>
+      <a class="ml-3 text-black">
+        <svg fill="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-5 h-5" viewBox="0 0 24 24">
+          <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"></path>
+        </svg>
+      </a>
+      <a class="ml-3 text-black">
+        <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-5 h-5" viewBox="0 0 24 24">
+          <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+          <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37zm1.5-4.87h.01"></path>
+        </svg>
+      </a>
+      <a class="ml-3 text-black">
+        <svg fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="0" class="w-5 h-5" viewBox="0 0 24 24">
+          <path stroke="none" d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"></path>
+          <circle cx="4" cy="4" r="2" stroke="none"></circle>
+        </svg>
+      </a>
+    </span>
+  </div>
+</footer>
+</div>
+<!-- footer end -->
+<script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+
+</body>
+</html>
